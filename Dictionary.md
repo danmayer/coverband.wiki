@@ -1,3 +1,5 @@
+This document is a work-in-progress. See discussion [here](https://github.com/danmayer/coverband/issues/312#issuecomment-521457261).
+
 <dl>
 
 
