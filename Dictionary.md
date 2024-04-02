@@ -1,4 +1,7 @@
-This document is a work-in-progress. See discussion [here](https://github.com/danmayer/coverband/issues/312#issuecomment-521457261).
+This document is a work-in-progress. See also:
+
+* [this section of the readme](https://github.com/danmayer/coverband?tab=readme-ov-file#interpreting-results)
+* discussion [here](https://github.com/danmayer/coverband/issues/312#issuecomment-521457261).
 
 <dl>
 
